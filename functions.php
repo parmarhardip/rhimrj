@@ -2635,12 +2635,13 @@ function issue_content_html( $year = '',$month = '' ){
 	}
 }
 
-function get_file_size( $file_id ){
+function rhimrj_get_file_size( $file_id ){
 	
 	if( empty( $file_id ) ) {
 		return false;
 	}
-	return $fileSize   = size_format( filesize( get_attached_file( $file_id ) ) );
+
+	return size_format( filesize( get_attached_file( $file_id ) ) );
 }
 
 function get_category_toggle_list() {
@@ -2943,8 +2944,8 @@ function the_single_issue_content_html( $issue_id, $issue_title, $issue_count ) 
 	<tr>
 		<td></td>
 		<?php					
-		$file_id = rr_get_field_raw( 'ice_pdf_upload', $issue_id );					
-		$fileSize = get_file_size($file_id);
+		$file_id = rr_get_field_raw( 'ice_pdf_upload', $issue_id );
+		$fileSize = rhimrj_get_file_size($file_id);
 		$abstract_after_line = false;
 		?>
 		<td colspan="2">

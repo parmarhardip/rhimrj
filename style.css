@@ -1,5 +1,5 @@
 /*
-Theme Name: RRJournals Theme
+Theme Name: Rhimrj Theme
 Theme URI: https://wordpress.org/themes/twentyseventeen/
 Author: the WordPress team
 Author URI: https://wordpress.org/
@@ -63,7 +63,7 @@ margin : 20px;
 padding : 0;
 font : 73% "Trebuchet MS", verdana, arial, sans-serif;
 color : #666;
-background : #003250;
+background : #1c5e55;
 width: 789px;
 margin: 0 auto;
 }
@@ -115,7 +115,7 @@ float : left;
 width : 100%;
 padding-left : 0;
 margin-left : 0;
-background : #036;
+background : #1c5e55;
 color : #fff;
 }
 #navcontainer ul li {
@@ -126,7 +126,7 @@ float : left;
 padding : 0.2em 1em;
 text-decoration : none;
 border-right : 1px solid #fff;
-background : #036;
+background : #1c5e55;
 color : #fff;
 }
 #navcontainer ul li a:hover {
@@ -172,7 +172,7 @@ width : 127px;
 padding : 0.1em 0.8em;
 text-decoration : none;
 color : #fff;
-background : #003366;
+background : #1c5e55;
 }
 #menu a:hover {
 background : #a1aac9;
@@ -205,7 +205,7 @@ clear : both;
 padding : 5px;
 margin-top : 5px;
 color : #bbd2e0;
-background : #003366;
+background : #1c5e55;
 }
 #footer a:link, #footer a:visited {
 	color: #eee;
@@ -222,7 +222,7 @@ color : #f2f2f5;
 h1, h2 {
 margin : 0 0 10px 0px;
 font-size : 110%;
-color : #003366;
+color : #1c5e55;
 background : inherit;
 letter-spacing: 0px;
 }
@@ -274,14 +274,14 @@ nav ul {
 }
 .nav a {
   display:block;
-  background: #036;
+  background: #1c5e55;
   color: #fff;
   text-decoration: none;
   padding: 0.8em 1.5em .8em 1.4em;
   text-transform: uppercase;
   font-size: 80%;
   letter-spacing: 2px;
-  text-shadow: 0 -1px 0 #036;
+  text-shadow: 0 -1px 0 #1c5e55;
   position: relative;
 }
 .nav{
@@ -302,11 +302,11 @@ nav ul {
 } 
 .nav > li > a {
   margin-bottom: 1px;
-  box-shadow: inset 0 2em 0.33em -0.5em #036;
+  box-shadow: inset 0 2em 0.33em -0.5em #1c5e55;
 }
 .nav > li:hover, 
 .nav > li:hover > a { 
-  border-bottom-color: #036;
+  border-bottom-color: #1c5e55;
 }
 .nav li:hover > a { 
   color:#dcdcdc; 
@@ -376,7 +376,7 @@ nav ul {
 .site-title a {
     font-size: 170%;
     margin: 0 0 10px 0;
-	color: #003366;
+	color: #1c5e55;
 }
 .site-sub-title {
     padding:  0;
@@ -501,7 +501,7 @@ input.wpcf7-form-control {
 }
 .contact-us form.wpcf7-form input[type="submit"] {
     width: 20%;
-    background: #003250;
+    background: #1c5e55;
     color: #fff;
     margin-top: 5px;
 	font-family: unset;
@@ -515,7 +515,7 @@ form#view-certificate tr td {
 }
 
 form#view-certificate td input[type="submit"], form#view-certificate td input[type="reset"] {
-    background: #003250;
+    background: #1c5e55;
     color:  #fff;
 }
 span.spdf {
@@ -523,11 +523,11 @@ span.spdf {
 }
 .volumn-btn{	
     padding: 3px 10px;
-    border: 1px solid #003250;
+    border: 1px solid #1c5e55;
 }
-blockquote {-webkit-margin-start: 10px;border-bottom: 1px solid #003250;}
+blockquote {-webkit-margin-start: 10px;border-bottom: 1px solid #1c5e55;}
 blockquote p strong {
-    color: #003250;
+    color: #1c5e55;
 }
 
 .modal {
@@ -640,7 +640,7 @@ table.cite-popup td {
 }
 .page-numbers.current,
 a.page-numbers:hover {
-	background: #003250;
+	background: #1c5e55;
 	color: #fff;
 }
 .nav-links {
@@ -735,7 +735,7 @@ element {
   width: 70%;
 }
 .content-area.search-page-content article {
-  border-bottom: 1px solid #003250;
+  border-bottom: 1px solid #1c5e55;
   margin-top: 10px;
 }
 .wrap {
@@ -803,11 +803,11 @@ table.rrBlueTable tbody td:first-child {
     float: left;
     width: 31%;
     margin: 5px 4px;
-    border: 1px solid #003250;
+    border: 1px solid #1c5e55;
 }
 .board-box li {
     margin: 10px 0;
-	border-bottom: 1px solid #003250;
+	border-bottom: 1px solid #1c5e55;
 }
 .rr_row:after {
     content: "";
